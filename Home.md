@@ -1,7 +1,7 @@
 *   [home](#intro)
-*   [Why](#why)
-*   [download](#download)
-*   [usage](#usage)
+*   [Why](#Why)
+*   [Getting Jsondb](#Getting Jsondb)
+*   [Using Jsondb](#Using Jsondb)
 
 # _JsonDB: a Opensource, Java-based, Database_
 
@@ -16,7 +16,7 @@ Supports encryption of data, XPath based search/find queries.
 
 [Checkout on GitHub](https://github.com/mwensveen-nl/jsondb-core)
 
-## Why Jsondb
+## Why
 
 You have a Java based program (or even Android App) and you:
 
@@ -29,16 +29,15 @@ You have a Java based program (or even Android App) and you:
 *   Want to be able to move the db files seamlessly, download updated files over network while db is running,
 *   Want to be able to safegaurd sensitive data (passwords etc) in the db data files, with some high strength encryption,
 
-## Why NOT Jsondb
+## Why NOT
 
 *   Jsondb loads the db data files into memory, all API’s return deeply cloned objects so you will need minimum as much memory as the size of data files and some more,
 *   Jsondb does not have full transaction support (does support Mongodb like atomic API’s)
 
-##### download
 
 ## Getting Jsondb
 
-Clone the github repo.
+Clone the github repo. https://github.com/mwensveen-nl/jsondb-core
 Use maven to build the Jarfile
 
 Add the jar file as a maven dependency to your project
@@ -53,8 +52,6 @@ Add the jar file as a maven dependency to your project
   <version>1.0.106</version>
 </dependency>
 ```
-
-##### usage
 
 ## Using Jsondb
 
