@@ -1,7 +1,7 @@
 *   [home](#intro)
 *   [Why use Jsondb](#Why)
-*   [Getting Jsondb](#Getting_Jsondb)
-*   [Using Jsondb](#Using_Jsondb)
+*   [Getting Jsondb](#Getting-Jsondb)
+*   [Using Jsondb](#Using-Jsondb)
 
 # _JsonDB: a Opensource, Java-based, Database_
 
