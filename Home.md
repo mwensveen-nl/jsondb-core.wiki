@@ -1,4 +1,4 @@
- [Home](#JsonDB) * [Why use Jsondb](#Why) * [Getting Jsondb](#Getting-Jsondb) * [Using Jsondb](#Using-Jsondb) * [History](#History)
+ [Home](#JsonDB) * [Why use Jsondb](#Why) * [Getting Jsondb](#Getting-Jsondb) * [Using Jsondb](#Using-Jsondb) * [Spring Boot](#Spring-Boot) * [History](#History)
 
 ![Jsondb](https://github.com/mwensveen-nl/jsondb-core/blob/main/src/image/jsondb.png)
 
@@ -271,6 +271,9 @@ String base64EncodedKey = CryptoUtil.generate128BitKey("SomeSecretPassword", "So
 ICipher newCipher = new Default1Cipher("SomeNewKey");
 jsonDBTemplate.changeEncryption(newCipher);
 ```
+
+## Spring Boot
+If you want to use Jsondb in a Spring Boot project, you can use the [jsond-db-spring-boot-started](https://github.com/mwensveen-nl/jsondb-spring-boot-starter/tree/Readme) to create a JsonDBTemplate.
 
 ## History
 
