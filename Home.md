@@ -16,8 +16,6 @@ Supports encryption of data, XPath based search/find queries.
 
 [Checkout on GitHub](https://github.com/mwensveen-nl/jsondb-core)
 
-##### Why
-
 ## Why Jsondb
 
 You have a Java based program (or even Android App) and you:
