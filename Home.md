@@ -1,10 +1,13 @@
-*   [home](#intro)
+*   [home](#JsonDB)
 *   [Why use Jsondb](#Why)
 *   [Getting Jsondb](#Getting-Jsondb)
 *   [Using Jsondb](#Using-Jsondb)
 *   [History](#History)
 
-# _JsonDB: a Opensource, Java-based, Database_
+![Jsondb](https://github.com/mwensveen-nl/jsondb-core/blob/main/src/image/jsondb.png)
+
+# JsonDB
+_a Opensource, Java-based, Database_
 
 
 ## stores its data as .json files
