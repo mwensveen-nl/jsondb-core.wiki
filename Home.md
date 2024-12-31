@@ -2,6 +2,7 @@
 *   [Why use Jsondb](#Why)
 *   [Getting Jsondb](#Getting-Jsondb)
 *   [Using Jsondb](#Using-Jsondb)
+*   [History](#History)
 
 # _JsonDB: a Opensource, Java-based, Database_
 
@@ -273,3 +274,10 @@ ICipher newCipher = new Default1Cipher("SomeNewKey");
 jsonDBTemplate.changeEncryption(newCipher);
 ```
 
+## History
+
+The original Jsondb was developed by [FarooqKhan](https://github.com/Jsondb/jsondb-core/).
+This fork exists because the original repo is nolonger maintained and is stuck on java 8.
+
+This wiki page is based on www.jsondb.io, which is nolonger available.
+A copy of the original site can be found at https://archive.ph/J8rOl
