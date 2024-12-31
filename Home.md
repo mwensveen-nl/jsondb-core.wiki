@@ -1,16 +1,11 @@
-*   [home](#JsonDB)
-*   [Why use Jsondb](#Why)
-*   [Getting Jsondb](#Getting-Jsondb)
-*   [Using Jsondb](#Using-Jsondb)
-*   [History](#History)
+ [Home](#JsonDB) * [Why use Jsondb](#Why) * [Getting Jsondb](#Getting-Jsondb) * [Using Jsondb](#Using-Jsondb) * [History](#History)
 
 ![Jsondb](https://github.com/mwensveen-nl/jsondb-core/blob/main/src/image/jsondb.png)
 
 # JsonDB
-_a Opensource, Java-based, Database_
+_An Opensource, Java-based, Database, that stores its data as .json files_
 
-
-## stores its data as .json files
+***
 
 Small memory footprint, runs embedded within your Java program,
 
